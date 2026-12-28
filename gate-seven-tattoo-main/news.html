@@ -46,7 +46,7 @@ body{font-family:'Outfit',sans-serif;background:var(--black);color:var(--cream);
 .cta{padding:5rem 3.5rem;text-align:center;border-top:1px solid var(--dark-border);background:radial-gradient(ellipse at 50% 50%,rgba(201,165,74,.03),transparent 60%),var(--black)}.cta h2{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:800;margin-bottom:1.2rem}.cta .sub{font-size:.75rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:2rem}
 .footer{display:flex;justify-content:space-between;align-items:center;padding:2rem 3.5rem;border-top:1px solid var(--dark-border)}.footer-left{font-size:.7rem;color:var(--text)}.footer-center{display:flex;gap:2.5rem}.footer-center a,.footer-right a{color:var(--text);font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;transition:color .3s}.footer-center a:hover,.footer-right a:hover{color:var(--gold)}
 .reveal{opacity:1;transform:none}
-@media(max-width:900px){.nav{padding:1rem 1.5rem}.nav-links{gap:1rem}.nav-links a{font-size:.6rem}.ph{padding:8rem 1.5rem 3rem}.news-wrap{padding:3rem 1.5rem}.news-grid{grid-template-columns:1fr}.news-card.featured{grid-column:span 1}.footer{flex-direction:column;gap:1rem;text-align:center}.nav-logo{--logo-h:52px}}
+@media(max-width:900px){.footer-grid{grid-template-columns:1fr !important;gap:2rem !important;padding:2rem 1.5rem !important}.nav{padding:1rem 1.5rem}.nav-links{gap:1rem}.nav-links a{font-size:.6rem}.ph{padding:8rem 1.5rem 3rem}.news-wrap{padding:3rem 1.5rem}.news-grid{grid-template-columns:1fr}.news-card.featured{grid-column:span 1}.footer{flex-direction:column;gap:1rem;text-align:center}.nav-logo{--logo-h:52px}}
 @media(max-width:900px){.nav-links{display:none}}
 /* HAMBURGER */
 .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px;z-index:1002;background:none;border:none}
@@ -91,7 +91,7 @@ body{font-family:'Outfit',sans-serif;background:var(--black);color:var(--cream);
 <section class="cta"><h2 class="reveal">DU WILLST NICHTS VERPASSEN?</h2><p class="sub reveal">Folge uns auf Instagram für tägliche Updates.</p><a href="https://instagram.com/gate.seven.tattoo" target="_blank" class="btn-gold reveal">@gate.seven.tattoo</a></section>
 
 <footer style="border-top:1px solid #1F1F1F">
-<div style="max-width:1400px;margin:0 auto;padding:3rem 1.5rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem">
+<div class="footer-grid" style="max-width:1400px;margin:0 auto;padding:3rem 1.5rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem">
 <div><div style="font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;color:#C9A54A;margin-bottom:1rem;font-weight:500">Adresse</div><p style="font-size:.8rem;color:#9A9590;line-height:1.8;font-weight:300">Gate Seven Tattoo<br>Steinbichlstraße 24<br>4812 Pinsdorf (Gmunden)</p></div>
 <div><div style="font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;color:#C9A54A;margin-bottom:1rem;font-weight:500">Kontakt</div><p style="font-size:.8rem;color:#9A9590;line-height:1.8;font-weight:300"><a href="tel:+436765906166" style="color:#9A9590;text-decoration:none">0676 5906166</a><br><a href="mailto:gate7tattoo@hotmail.com" style="color:#9A9590;text-decoration:none">gate7tattoo@hotmail.com</a></p></div>
 <div><div style="font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;color:#C9A54A;margin-bottom:1rem;font-weight:500">Öffnungszeiten</div><p style="font-size:.8rem;color:#9A9590;line-height:1.8;font-weight:300">Mo – Fr: 09:00 – 17:00<br>Sa: Auf Anfrage<br>So: Geschlossen</p></div>
@@ -171,7 +171,7 @@ loadNews();
 <section class="cta"><h2 class="reveal">DU WILLST NICHTS VERPASSEN?</h2><p class="sub reveal">Folge uns auf Instagram für tägliche Updates.</p><a href="https://instagram.com/gate.seven.tattoo" target="_blank" class="btn-gold reveal">@gate.seven.tattoo</a></section>
 
 <footer style="border-top:1px solid #1F1F1F">
-<div style="max-width:1400px;margin:0 auto;padding:3rem 1.5rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem">
+<div class="footer-grid" style="max-width:1400px;margin:0 auto;padding:3rem 1.5rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem">
 <div><div style="font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;color:#C9A54A;margin-bottom:1rem;font-weight:500">Adresse</div><p style="font-size:.8rem;color:#9A9590;line-height:1.8;font-weight:300">Gate Seven Tattoo<br>Steinbichlstraße 24<br>4812 Pinsdorf (Gmunden)</p></div>
 <div><div style="font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;color:#C9A54A;margin-bottom:1rem;font-weight:500">Kontakt</div><p style="font-size:.8rem;color:#9A9590;line-height:1.8;font-weight:300"><a href="tel:+436765906166" style="color:#9A9590;text-decoration:none">0676 5906166</a><br><a href="mailto:gate7tattoo@hotmail.com" style="color:#9A9590;text-decoration:none">gate7tattoo@hotmail.com</a></p></div>
 <div><div style="font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;color:#C9A54A;margin-bottom:1rem;font-weight:500">Öffnungszeiten</div><p style="font-size:.8rem;color:#9A9590;line-height:1.8;font-weight:300">Mo – Fr: 09:00 – 17:00<br>Sa: Auf Anfrage<br>So: Geschlossen</p></div>
