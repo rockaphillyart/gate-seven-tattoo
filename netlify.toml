@@ -1,7 +1,7 @@
 [build]
   base = "gate-seven-tattoo-main"
   command = "node build.js"
-  publish = "gate-seven-tattoo-main"
+  publish = "."
 
 [[headers]]
   for = "/content/*"
