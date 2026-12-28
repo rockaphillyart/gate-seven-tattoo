@@ -1,0 +1,8 @@
+[build]
+  command = "node build.js"
+  publish = "."
+
+[[headers]]
+  for = "/content/*"
+  [headers.values]
+    Access-Control-Allow-Origin = "*"

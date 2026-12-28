@@ -1,0 +1,33 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "uploads"
+public_folder: "/uploads"
+
+locale: "de"
+
+collections:
+  - name: "news"
+    label: "News"
+    folder: "content/news"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    fields:
+      - { label: "Datum", name: "date", widget: "datetime", format: "DD.MM.YYYY", date_format: "DD.MM.YYYY", time_format: false }
+      - { label: "Titel", name: "title", widget: "string" }
+      - { label: "Text", name: "body", widget: "markdown" }
+      - { label: "Bild", name: "image", widget: "image", required: false }
+      - { label: "Kategorie", name: "category", widget: "select", options: ["Studio Update", "Flash Day", "Neuer Artist", "Events", "Allgemein"], default: "Allgemein" }
+
+  - name: "gallery"
+    label: "Galerie"
+    folder: "content/gallery"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Titel", name: "title", widget: "string" }
+      - { label: "Bild", name: "image", widget: "image" }
+      - { label: "Artist", name: "artist", widget: "select", options: ["Madi", "Viktor"] }
+      - { label: "Stil", name: "style", widget: "select", options: ["Black & Grey", "Realismus", "Fineline", "Ornamente", "Mandala", "Color", "Cover-Up", "Mikrorealismus"] }
+      - { label: "Reihenfolge", name: "order", widget: "number", default: 0, required: false }
